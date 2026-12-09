@@ -1,0 +1,16 @@
+✔ T01: request enters the register with 24 hourly values (781.6394ms)
+✔ T02: invalid date, negative volume and short request are rejected (450.7639ms)
+✔ T03: exact duplicate is idempotent and a conflicting ID is rejected (437.8624ms)
+✔ T04: only the latest revision contributes to the plan (426.9679ms)
+✔ T05: missing request is forecast from preceding readings only (440.9629ms)
+✔ T06: insufficient history preserves the last approved result (425.7361ms)
+✔ T07: only a current draft can be confirmed by a specialist (430.8314ms)
+✔ T08: PostgreSQL rolls back an invalid write (415.3198ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3947.264

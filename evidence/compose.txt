@@ -1,0 +1,2 @@
+docker compose config --quiet
+exit code 0

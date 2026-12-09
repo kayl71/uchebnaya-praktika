@@ -1,0 +1,8 @@
+PostgreSQL 17.5
+request {"status":"accepted","id":"A-1"}
+request {"status":"accepted","id":"A-2"}
+plan {"status":"draft","id":1,"total_kwh":"408.00","hours":48,"forecast_hours":24}
+specialist {"status":"approved","id":1}
+sql {"id":"A-1","revision":1,"hours":24,"total_kwh":"240.00"}
+sql {"id":"A-2","revision":2,"hours":24,"total_kwh":"264.00"}
+benchmark {"operation":"hourly values query","runs":100,"mean_ms":1.39}
