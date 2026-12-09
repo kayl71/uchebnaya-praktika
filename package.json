@@ -1,0 +1,12 @@
+{
+  "name": "energy-request-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "test": "node --test planner.test.mjs"
+  },
+  "dependencies": { "@electric-sql/pglite": "0.3.15" }
+}
