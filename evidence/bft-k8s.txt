@@ -1,0 +1,6 @@
+> kubectl kustomize k8s
+apiVersion: batch/v1
+kind: Job
+  name: energy-request-planner
+        image: energy-request-planner:1.0.0
+      restartPolicy: Never

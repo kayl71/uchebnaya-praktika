@@ -1,0 +1,7 @@
+> SELECT version();
+PostgreSQL 17.5
+> SELECT source, COUNT(*) AS hours, SUM(kwh) AS kwh
+  FROM plan_hour GROUP BY source ORDER BY source;
+source     hours  kwh
+forecast   24     144.00
+request    24     264.00

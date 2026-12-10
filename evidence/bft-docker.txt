@@ -1,0 +1,4 @@
+> docker compose config --quiet
+exit code 0
+> docker compose config --services
+planner
