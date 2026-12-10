@@ -1,0 +1,4 @@
+objects	requests	rows	forecast	kwh	intake_ms	median_ms	max_ms	approved
+2	1	48	24	408.00	7.7	6.6	7.4	1
+50	25	1200	600	10200.00	71.3	31.6	33.6	1
+200	100	4800	2400	40800.00	242.1	110.0	112.0	1

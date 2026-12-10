@@ -1,0 +1,4 @@
+$ uname -s
+Linux
+$ printf 'accepted\nrejected\naccepted\n' | grep -c '^accepted$'
+2

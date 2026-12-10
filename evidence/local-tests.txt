@@ -1,0 +1,20 @@
+
+> energy-request-planner@1.0.0 test
+> node --test planner.test.mjs
+
+✔ T01: request enters the register with 24 hourly values (804.8505ms)
+✔ T02: invalid date, negative volume and short request are rejected (456.5685ms)
+✔ T03: exact duplicate is idempotent and a conflicting ID is rejected (459.2337ms)
+✔ T04: only the latest revision contributes to the plan (433.3449ms)
+✔ T05: missing request is forecast from preceding readings only (452.7063ms)
+✔ T06: insufficient history preserves the last approved result (497.4773ms)
+✔ T07: only a current draft can be confirmed by a specialist (509.193ms)
+✔ T08: PostgreSQL rolls back an invalid write (481.0971ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4246.8781
